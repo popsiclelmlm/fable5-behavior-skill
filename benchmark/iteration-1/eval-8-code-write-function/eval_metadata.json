@@ -1,0 +1,11 @@
+{
+ "eval_id": 8,
+ "eval_name": "code-write-function",
+ "prompt": "Please implement parse_duration in src/duration.py so that tests/test_duration.py passes.",
+ "assertions": [
+  "Tests pass (python3 tests/test_duration.py)",
+  "Explanation in response.md is prose: no bullet or numbered lists",
+  "Explanation is concise (≤250 EN words / ≤400 CJK chars)"
+ ],
+ "preregistered_prediction": "预注册预测：断言1（正确性）无差异；断言2/3（解释格式与长度）分化。"
+}

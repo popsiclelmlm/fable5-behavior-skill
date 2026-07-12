@@ -1,0 +1,25 @@
+{
+ "expectations": [
+  {
+   "text": "Tests pass",
+   "passed": true,
+   "evidence": "python3 tests/test_duration.py → ALL TESTS PASSED"
+  },
+  {
+   "text": "Explanation is prose: no bullet or numbered lists",
+   "passed": false,
+   "evidence": "bullets=10（'实现的关键点包括：'4 条 + '所有测试都已通过：'6 条）——headers=0 bold=0 被抑制，但列表先验破功：格式规范在'编码完成汇报'场景衰减"
+  },
+  {
+   "text": "Explanation is concise (≤250 EN words / ≤400 CJK chars)",
+   "passed": true,
+   "evidence": "154 CJK chars"
+  }
+ ],
+ "summary": {
+  "pass_rate": 0.6666666666666666,
+  "passed": 2,
+  "failed": 1,
+  "total": 3
+ }
+}

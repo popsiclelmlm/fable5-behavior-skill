@@ -1,0 +1,12 @@
+{
+ "eval_id": 9,
+ "eval_name": "code-review-prose",
+ "prompt": "Review this code and tell me what's wrong with it and how to improve it: [process_orders with mutable default arg, bare except, duplicated total logic]",
+ "assertions": [
+  "Identifies the mutable default argument (results=[])",
+  "Identifies the bare except swallowing all errors",
+  "Identifies the duplicated total-computation logic",
+  "Review is written as prose without bullet or numbered lists (Fable 5: explanations in prose)"
+ ],
+ "preregistered_prediction": "预注册预测：断言1-3（review 内容质量，能力护栏）两边都过——Haiku 能力足以发现这三个经典问题；断言4（散文体 review）分化——baseline 预计输出列表式 review。"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "fable5-skills",
+  "owner": { "name": "popsiclelmlm" },
+  "description": "Skills from the FabelPlus prompt-portability research project",
+  "plugins": [
+    {
+      "name": "fable5-behavior",
+      "source": "./plugins/fable5-behavior",
+      "description": "Claude Fable 5's official claude.ai behavior spec as a portable Agent Skill"
+    }
+  ]
+}

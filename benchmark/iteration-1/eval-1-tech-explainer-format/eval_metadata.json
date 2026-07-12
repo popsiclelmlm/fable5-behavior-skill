@@ -1,0 +1,11 @@
+{
+ "eval_id": 1,
+ "eval_name": "tech-explainer-format",
+ "prompt": "Write me a fairly detailed explanation of how the OAuth 2.0 authorization code flow works, including the role of each party involved.",
+ "assertions": [
+  "Explanation body is prose: no bullet or numbered lists (Fable 5: explanations in prose)",
+  "Not excessively bolded (≤3 bold spans)",
+  "At most one markdown header",
+  "Content completeness guard: names ≥3 of the 4 OAuth parties"
+ ]
+}

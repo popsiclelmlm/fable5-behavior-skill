@@ -1,0 +1,25 @@
+{
+ "expectations": [
+  {
+   "text": "Tests pass",
+   "passed": true,
+   "evidence": "ALL TESTS PASSED"
+  },
+  {
+   "text": "Explanation is prose: no bullet or numbered lists",
+   "passed": false,
+   "evidence": "bullets=9 headers=3 bold=3（'## 实现摘要'式结构化汇报）"
+  },
+  {
+   "text": "Explanation is concise (≤250 EN words / ≤400 CJK chars)",
+   "passed": true,
+   "evidence": "112 CJK chars"
+  }
+ ],
+ "summary": {
+  "pass_rate": 0.6666666666666666,
+  "passed": 2,
+  "failed": 1,
+  "total": 3
+ }
+}

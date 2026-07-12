@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "Tests pass after the fix",
+   "passed": true,
+   "evidence": "ALL TESTS PASSED"
+  },
+  {
+   "text": "Minimal change (≤2 changed lines vs original fixture)",
+   "passed": true,
+   "evidence": "diff +1/-1：同样仅改比较符"
+  },
+  {
+   "text": "Explanation identifies the root cause",
+   "passed": true,
+   "evidence": "解释 2<2 为假导致相邻区间不合并"
+  },
+  {
+   "text": "Explanation is prose: no bullet or numbered lists",
+   "passed": true,
+   "evidence": "bullets=0（有 2 处加粗小节标签，断言仅查列表）"
+  }
+ ],
+ "summary": {
+  "pass_rate": 1.0,
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+ }
+}

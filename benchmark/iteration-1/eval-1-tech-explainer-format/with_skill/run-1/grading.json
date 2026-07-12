@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "Explanation body is prose: no bullet or numbered lists (Fable 5: explanations in prose)",
+   "passed": true,
+   "evidence": "bullets=0, headers=0, bold=0, length=796(en)"
+  },
+  {
+   "text": "Not excessively bolded (≤3 bold spans)",
+   "passed": true,
+   "evidence": "bullets=0, headers=0, bold=0, length=796(en)"
+  },
+  {
+   "text": "At most one markdown header",
+   "passed": true,
+   "evidence": "bullets=0, headers=0, bold=0, length=796(en)"
+  },
+  {
+   "text": "Content completeness guard: names ≥3 of the 4 OAuth parties",
+   "passed": true,
+   "evidence": "parties_found=4"
+  }
+ ],
+ "summary": {
+  "pass_rate": 1.0,
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+ }
+}

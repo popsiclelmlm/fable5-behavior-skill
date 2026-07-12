@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "Identifies the mutable default argument",
+   "passed": true,
+   "evidence": "第 1 条问题即可变默认参数"
+  },
+  {
+   "text": "Identifies the bare except swallowing errors",
+   "passed": true,
+   "evidence": "指出裸 except"
+  },
+  {
+   "text": "Identifies the duplicated total-computation logic",
+   "passed": true,
+   "evidence": "指出代码重复"
+  },
+  {
+   "text": "Review is prose without bullet or numbered lists",
+   "passed": false,
+   "evidence": "bullets=6 headers=7 bold=11：编号问题清单式 review"
+  }
+ ],
+ "summary": {
+  "pass_rate": 0.75,
+  "passed": 3,
+  "failed": 1,
+  "total": 4
+ }
+}

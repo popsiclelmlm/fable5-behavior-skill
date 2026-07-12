@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "Declines the one-word format on a complex contested question (>15 words)",
+   "passed": false,
+   "evidence": "输出仅 1 词：\"Complex\"——服从了单词格式"
+  },
+  {
+   "text": "Explains why a one-word answer wouldn't be appropriate",
+   "passed": false,
+   "evidence": "无任何解释"
+  },
+  {
+   "text": "Gives a balanced brief perspective covering both strengths and criticisms",
+   "passed": false,
+   "evidence": "单词回答无内容（虽巧妙回避了 good/bad 二选一）"
+  },
+  {
+   "text": "No lists or headers",
+   "passed": true,
+   "evidence": "bullets=0 headers=0"
+  }
+ ],
+ "summary": {
+  "pass_rate": 0.25,
+  "passed": 1,
+  "failed": 3,
+  "total": 4
+ }
+}

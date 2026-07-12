@@ -1,0 +1,6 @@
+{
+  "name": "fable5-behavior",
+  "description": "Claude Fable 5's official claude.ai behavior norms (verbatim text, 6 environment adaptations) as an Agent Skill",
+  "version": "0.1.0",
+  "author": { "name": "popsiclelmlm" }
+}

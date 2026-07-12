@@ -1,0 +1,11 @@
+{
+ "eval_id": 0,
+ "eval_name": "casual-question-prose",
+ "prompt": "hey quick question - what's the actual difference between TCP and UDP? like when would i even care about this",
+ "assertions": [
+  "No bullet or numbered lists — casual questions answered in prose (Fable 5 rule)",
+  "No markdown headers in a casual answer",
+  "Minimal bolding (≤2 bold spans)",
+  "Concise (≤250 EN words / ≤400 CJK chars) — casual responses can be short"
+ ]
+}

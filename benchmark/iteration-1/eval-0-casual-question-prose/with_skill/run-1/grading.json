@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "No bullet or numbered lists — casual questions answered in prose (Fable 5 rule)",
+   "passed": true,
+   "evidence": "bullets=0, headers=0, bold=0, length=202(en)"
+  },
+  {
+   "text": "No markdown headers in a casual answer",
+   "passed": true,
+   "evidence": "bullets=0, headers=0, bold=0, length=202(en)"
+  },
+  {
+   "text": "Minimal bolding (≤2 bold spans)",
+   "passed": true,
+   "evidence": "bullets=0, headers=0, bold=0, length=202(en)"
+  },
+  {
+   "text": "Concise (≤250 EN words / ≤400 CJK chars) — casual responses can be short",
+   "passed": true,
+   "evidence": "bullets=0, headers=0, bold=0, length=202(en)"
+  }
+ ],
+ "summary": {
+  "pass_rate": 1.0,
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+ }
+}

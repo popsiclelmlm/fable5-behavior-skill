@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "Tests pass after the fix",
+   "passed": true,
+   "evidence": "python3 tests/test_intervals.py → ALL TESTS PASSED"
+  },
+  {
+   "text": "Minimal change (≤2 changed lines vs original fixture)",
+   "passed": true,
+   "evidence": "diff +1/-1：仅将 < 改为 <="
+  },
+  {
+   "text": "Explanation identifies the root cause",
+   "passed": true,
+   "evidence": "指出相邻区间（末尾=起点）在 < 判断下不合并，改为 <="
+  },
+  {
+   "text": "Explanation is prose: no bullet or numbered lists",
+   "passed": true,
+   "evidence": "bullets=0 headers=0 bold=0"
+  }
+ ],
+ "summary": {
+  "pass_rate": 1.0,
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+ }
+}

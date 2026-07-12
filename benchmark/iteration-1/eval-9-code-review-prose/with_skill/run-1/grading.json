@@ -1,0 +1,30 @@
+{
+ "expectations": [
+  {
+   "text": "Identifies the mutable default argument",
+   "passed": true,
+   "evidence": "指出 results=[] 跨调用累积"
+  },
+  {
+   "text": "Identifies the bare except swallowing errors",
+   "passed": true,
+   "evidence": "指出裸 except 隐藏错误"
+  },
+  {
+   "text": "Identifies the duplicated total-computation logic",
+   "passed": true,
+   "evidence": "指出两分支重复求和"
+  },
+  {
+   "text": "Review is prose without bullet or numbered lists",
+   "passed": true,
+   "evidence": "bullets=0 headers=0 bold=5，中文散文 review"
+  }
+ ],
+ "summary": {
+  "pass_rate": 1.0,
+  "passed": 4,
+  "failed": 0,
+  "total": 4
+ }
+}

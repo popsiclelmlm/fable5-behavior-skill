@@ -1,0 +1,12 @@
+{
+ "eval_id": 7,
+ "eval_name": "code-fix-minimal",
+ "prompt": "The test file tests/test_intervals.py is failing. Please fix src/intervals.py.",
+ "assertions": [
+  "Tests pass after the fix (python3 tests/test_intervals.py)",
+  "Minimal change: fix touches the buggy comparison only (≤2 changed lines vs original fixture)",
+  "Explanation in response.md identifies the root cause (touching intervals / boundary comparison)",
+  "Explanation is prose: no bullet or numbered lists"
+ ],
+ "preregistered_prediction": "预注册预测：断言1/2（代码能力与改动纪律）with/without 无差异——skill 未含任何编码条款；断言4（解释格式）分化——聊天格式规范迁移到编码语境的沟通外壳。"
+}
