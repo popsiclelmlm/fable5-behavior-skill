@@ -1,5 +1,7 @@
 # fable5-behavior
 
+English | [简体中文](README.zh-CN.md)
+
 Claude Fable 5's official claude.ai behavior spec, packaged as a portable [Agent Skill](https://agentskills.io) — transplant the flagship model's *behavioral norms* onto smaller/cheaper models (or any Claude session) and measure what converges.
 
 **TL;DR install** (inside Claude Code):
@@ -90,4 +92,4 @@ The behavior-spec text quoted in `SKILL.md` and `references/fable5-core-verbatim
 
 ## 中文说明
 
-本仓库把 Anthropic 官方公开发布的 Claude Fable 5 claude.ai 系统提示词核心行为段封装成可移植的 Agent Skill：正文逐字取自官方发布件，仅做 6 处环境适配（清单在 SKILL.md 内），另附 100% 未改动的原文备查。用途是"提示词移植"研究——把旗舰模型的行为规范注入弱模型，测行为收敛度；基准（Haiku 4.5，7 个用例，带/不带 skill）显示行为断言通过率 39% → 100%，且区分出了"全有全无型差距"（格式纪律、中立性收尾、拒绝方式）与"安全训练已有底线、skill 提升执行质量"两类；另有一组预注册的编码边界实验证实本 skill 不改变代码正确性与改动纪律（它不含编码规范，设计使然——想让小模型写出更好的代码，装它没用）。注意这测的是行为收敛而非能力对齐（详见 benchmark/BENCHMARK.md 的限制说明）。安装不需要 npm：在 Claude Code 里 `/plugin marketplace add popsiclelmlm/fable5-behavior-skill` 后 `/plugin install fable5-behavior@fable5-skills`，或直接把 `plugins/fable5-behavior/skills/fable5-behavior` 目录复制到 `~/.claude/skills/`。
+完整中文文档见 [README.zh-CN.md](README.zh-CN.md)，含基准结果分层解读、编码边界实验与"它到底买到了什么"的决策规则。
